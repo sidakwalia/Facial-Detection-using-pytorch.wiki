@@ -1,5 +1,6 @@
-Welcome to the Facial-Recgonition-using-pytorch Guide!
-![face_408](https://user-images.githubusercontent.com/38668655/93015345-ad34d400-f5f3-11ea-9178-796a17c860fa.jpeg)
+Welcome to the Facial-Recognition-using-pytorch Guide!
 
+<img width="684" alt="download" src="https://user-images.githubusercontent.com/38668655/93015729-bbd0ba80-f5f6-11ea-81dd-ff0c4772e140.png">
 
+![face_4018](https://user-images.githubusercontent.com/38668655/93015733-c2f7c880-f5f6-11ea-8be2-c36c0286205d.jpeg)
 
